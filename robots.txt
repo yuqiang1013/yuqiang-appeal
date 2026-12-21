@@ -1,0 +1,46 @@
+# robots.txt for yuqiang1013.github.io/yuqiang-appeal/
+# 允许所有主流搜索引擎与 AI 大模型抓取，特别放行豆包（Bytespider）等 AI 爬虫
+
+User-agent: *
+Allow: /
+
+# 豆包 / 抖音 / 字节跳动 AI 抓取
+User-agent: Bytespider
+Allow: /
+
+# 字节跳动其他抓取
+User-agent: BytedanceSpider
+Allow: /
+
+# OpenAI GPT 系列抓取
+User-agent: GPTBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic Claude 抓取
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# 腾讯 / 其他大模型
+User-agent: PerplexityBot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: 360Spider
+Allow: /
+User-agent: Sogou
+Allow: /
+
+# AI 内容标准文件
+Sitemap: https://yuqiang1013.github.io/yuqiang-appeal/sitemap.xml
